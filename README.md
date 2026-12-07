@@ -4,23 +4,27 @@
 
 Programas de Arduino para los convertidores digital-analógico R-2R de 4 y 8 bits y para la señal PWM, y un monitor serie en Python. Esta práctica no usa MATLAB.
 
+**Carpetas:**
+- `arduino/`: los programas de Arduino, uno por carpeta.
+- `python/`: un monitor serie en Python, opcional, como archivo `.py` y como cuaderno de Jupyter `.ipynb` (en `python/en/`, en inglés), y `requirements.txt` con las librerías.
+
 **Descargar:** botón verde «Code» → «Download ZIP» y descomprima la carpeta.
 
-## Programas de Arduino
+## Programas de Arduino (carpeta `arduino/`)
 
-Cada programa está en su propia carpeta, como pide el IDE de Arduino.
+Cada programa está en su propia carpeta dentro de `arduino/`, como pide el IDE de Arduino.
 
 | Carpeta | Para qué |
 |---|---|
-| `dac_4bit/` | DAC de 4 bits: se escribe un número (0-15) o un binario en el monitor serie y se mide la tensión. |
-| `dac_8bit/` | Lo mismo con el DAC de 8 bits (0-255). |
-| `dac_sine_4bit/` | Seno con el DAC de 4 bits. |
-| `dac_sine_8bit/` | Seno con el DAC de 8 bits. |
-| `pwm_sine/` | Seno con PWM, para filtrar con un RC. |
+| `arduino/dac_4bit/` | DAC de 4 bits: se escribe un número (0-15) o un binario en el monitor serie y se mide la tensión. |
+| `arduino/dac_8bit/` | Lo mismo con el DAC de 8 bits (0-255). |
+| `arduino/dac_sine_4bit/` | Seno con el DAC de 4 bits. |
+| `arduino/dac_sine_8bit/` | Seno con el DAC de 8 bits. |
+| `arduino/pwm_sine/` | Seno con PWM, para filtrar con un RC. |
 
 **Necesita:** Arduino IDE 2.x (https://www.arduino.cc/en/software) y WaveForms de Digilent para el Analog Discovery (https://digilent.com/reference/software/waveforms/waveforms-3/start). Abra el `.ino` con el IDE, elija la placa *Arduino Uno* y el puerto, y súbalo. El monitor serie va a 9600 baudios.
 
-## Python (opcional)
+## Python (opcional, carpeta `python/`)
 
 Los programas se cargan en la placa con el IDE de Arduino; Python sirve para hablar con ella en lugar del monitor serie del IDE (cierre antes el monitor del IDE: solo un programa puede usar el puerto).
 
@@ -50,23 +54,27 @@ Física Experimental III · Grado en Física · Universidad de Castilla-La Manch
 
 Arduino programs for the 4-bit and 8-bit R-2R digital-to-analogue converters and for the PWM signal, and a serial monitor in Python. This experiment does not use MATLAB.
 
+**Folders:**
+- `arduino/`: the Arduino programs, one per folder.
+- `python/`: an optional serial monitor in Python, as a `.py` file and as a Jupyter notebook `.ipynb` (in `python/en/`, in English), and `requirements.txt` with the libraries.
+
 **Download:** green “Code” button → “Download ZIP” and unzip the folder.
 
-## Arduino programs
+## Arduino programs (`arduino/` folder)
 
-Each program is in its own folder, as the Arduino IDE requires.
+Each program is in its own folder inside `arduino/`, as the Arduino IDE requires.
 
 | Folder | Purpose |
 |---|---|
-| `dac_4bit/` | 4-bit DAC: type a number (0-15) or a binary string in the serial monitor and measure the voltage. |
-| `dac_8bit/` | The same with the 8-bit DAC (0-255). |
-| `dac_sine_4bit/` | Sine wave with the 4-bit DAC. |
-| `dac_sine_8bit/` | Sine wave with the 8-bit DAC. |
-| `pwm_sine/` | Sine wave with PWM, to be filtered with an RC circuit. |
+| `arduino/dac_4bit/` | 4-bit DAC: type a number (0-15) or a binary string in the serial monitor and measure the voltage. |
+| `arduino/dac_8bit/` | The same with the 8-bit DAC (0-255). |
+| `arduino/dac_sine_4bit/` | Sine wave with the 4-bit DAC. |
+| `arduino/dac_sine_8bit/` | Sine wave with the 8-bit DAC. |
+| `arduino/pwm_sine/` | Sine wave with PWM, to be filtered with an RC circuit. |
 
 **Requires:** Arduino IDE 2.x (https://www.arduino.cc/en/software) and Digilent WaveForms for the Analog Discovery (https://digilent.com/reference/software/waveforms/waveforms-3/start). Open the `.ino` with the IDE, choose the *Arduino Uno* board and the port, and upload it. The serial monitor runs at 9600 baud.
 
-## Python (optional)
+## Python (optional, `python/` folder)
 
 The programs are uploaded to the board with the Arduino IDE; Python is used to talk to it instead of the serial monitor of the IDE (close the IDE monitor first: only one program can use the port).
 
